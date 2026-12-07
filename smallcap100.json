@@ -2,42 +2,42 @@
   "latest": {
     "index_name": "NIFTY SMALLCAP 100",
     "symbol": "NSE:CNXSMALLCAP",
-    "date": "04-12-2026",
-    "cmp": 19718.6,
-    "open": 19759.45,
-    "high": 19759.7,
-    "low": 19543.05,
-    "close": 19718.6,
-    "change_pct": -0.2,
-    "volume": 988675683,
-    "ema10": 19600.11,
-    "ema20": 19452.96,
+    "date": "07-12-2026",
+    "cmp": 19917.65,
+    "open": 19756.95,
+    "high": 19917.65,
+    "low": 19722.35,
+    "close": 19917.65,
+    "change_pct": 1.01,
+    "volume": 506591358,
+    "ema10": 19657.84,
+    "ema20": 19497.22,
     "rule1_met": true,
     "rule2_met": true,
     "entry_allowed": true,
     "status_text": "ENTRY ALLOWED",
-    "rule1_desc": "CMP (19,718.60) > 10 EMA (19,600.11) and > 20 EMA (19,452.96)",
-    "rule2_desc": "10 EMA (19,600.11) > 20 EMA (19,452.96)",
+    "rule1_desc": "CMP (19,917.65) > 10 EMA (19,657.84) and > 20 EMA (19,497.22)",
+    "rule2_desc": "10 EMA (19,657.84) > 20 EMA (19,497.22)",
     "smallcap_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [],
       "monthly_resistance": [
         {
           "level": 20187,
-          "diff_pts": 468.4,
-          "diff_pct": 2.38
+          "diff_pts": 269.35,
+          "diff_pct": 1.35
         }
       ],
       "monthly_support": [
         {
           "level": 19224,
-          "diff_pts": -494.6,
-          "diff_pct": -2.51
+          "diff_pts": -693.65,
+          "diff_pct": -3.48
         },
         {
           "level": 16691,
-          "diff_pts": -3027.6,
-          "diff_pct": -15.35
+          "diff_pts": -3226.65,
+          "diff_pct": -16.2
         }
       ]
     },
@@ -56,88 +56,101 @@
       6048,
       4619
     ],
-    "nifty_cmp": 25698.9,
-    "nifty_change_pct": 0.2,
+    "nifty_cmp": 25921.2,
+    "nifty_change_pct": 0.87,
     "nifty_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -29.9,
-          "diff_pct": -0.12
+          "diff_pts": -252.2,
+          "diff_pct": -0.97
         },
         {
           "level": 25448,
-          "diff_pts": -250.9,
-          "diff_pct": -0.98
+          "diff_pts": -473.2,
+          "diff_pct": -1.83
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 674.1,
-          "diff_pct": 2.62
+          "diff_pts": 451.8,
+          "diff_pct": 1.74
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -924.9,
-          "diff_pct": -3.6
+          "diff_pts": -1147.2,
+          "diff_pct": -4.43
         },
         {
           "level": 21964,
-          "diff_pts": -3734.9,
-          "diff_pct": -14.53
+          "diff_pts": -3957.2,
+          "diff_pct": -15.27
         }
       ]
     },
-    "updated_at": "2026-12-06 22:02:45"
+    "updated_at": "2026-12-07 15:00:50"
   },
   "nifty": {
     "symbol": "NSE:NIFTY",
     "index_name": "NIFTY 50",
-    "cmp": 25698.9,
-    "change_pct": 0.2,
-    "open": 25677.65,
-    "high": 25802.65,
-    "low": 25457.15,
+    "cmp": 25921.2,
+    "change_pct": 0.87,
+    "open": 25726.9,
+    "high": 25921.2,
+    "low": 25677.0,
     "nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -29.9,
-          "diff_pct": -0.12
+          "diff_pts": -252.2,
+          "diff_pct": -0.97
         },
         {
           "level": 25448,
-          "diff_pts": -250.9,
-          "diff_pct": -0.98
+          "diff_pts": -473.2,
+          "diff_pct": -1.83
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 674.1,
-          "diff_pct": 2.62
+          "diff_pts": 451.8,
+          "diff_pct": 1.74
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -924.9,
-          "diff_pct": -3.6
+          "diff_pts": -1147.2,
+          "diff_pct": -4.43
         },
         {
           "level": 21964,
-          "diff_pts": -3734.9,
-          "diff_pct": -14.53
+          "diff_pts": -3957.2,
+          "diff_pct": -15.27
         }
       ]
     }
   },
   "history": [
+    {
+      "date": "07-12-2026",
+      "open": 19756.95,
+      "high": 19917.65,
+      "low": 19722.35,
+      "close": 19917.65,
+      "volume": 506591358,
+      "ema10": 19656.38,
+      "ema20": 19493.13,
+      "rule1_met": true,
+      "rule2_met": true,
+      "entry_allowed": true
+    },
     {
       "date": "04-12-2026",
       "open": 19759.45,
@@ -146,7 +159,7 @@
       "close": 19718.6,
       "volume": 988675683,
       "ema10": 19598.32,
-      "ema20": 19448.73,
+      "ema20": 19448.44,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -159,7 +172,7 @@
       "close": 19758.0,
       "volume": 426826410,
       "ema10": 19571.59,
-      "ema20": 19420.33,
+      "ema20": 19420.0,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -172,7 +185,7 @@
       "close": 19732.0,
       "volume": 334227369,
       "ema10": 19530.16,
-      "ema20": 19384.78,
+      "ema20": 19384.42,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -185,7 +198,7 @@
       "close": 19816.05,
       "volume": 315501521,
       "ema10": 19485.31,
-      "ema20": 19348.23,
+      "ema20": 19347.84,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -198,7 +211,7 @@
       "close": 19660.55,
       "volume": 378012803,
       "ema10": 19411.81,
-      "ema20": 19298.99,
+      "ema20": 19298.55,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -210,8 +223,8 @@
       "low": 19380.9,
       "close": 19481.3,
       "volume": 328720376,
-      "ema10": 19356.54,
-      "ema20": 19260.93,
+      "ema10": 19356.53,
+      "ema20": 19260.45,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -224,7 +237,7 @@
       "close": 19372.15,
       "volume": 311293439,
       "ema10": 19328.81,
-      "ema20": 19237.73,
+      "ema20": 19237.2,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -237,7 +250,7 @@
       "close": 19229.35,
       "volume": 338405291,
       "ema10": 19319.18,
-      "ema20": 19223.58,
+      "ema20": 19222.99,
       "rule1_met": false,
       "rule2_met": true,
       "entry_allowed": false
@@ -250,7 +263,7 @@
       "close": 19314.4,
       "volume": 333334265,
       "ema10": 19339.14,
-      "ema20": 19222.97,
+      "ema20": 19222.32,
       "rule1_met": false,
       "rule2_met": true,
       "entry_allowed": false
@@ -263,7 +276,7 @@
       "close": 19443.6,
       "volume": 368795209,
       "ema10": 19344.64,
-      "ema20": 19213.35,
+      "ema20": 19212.63,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -275,8 +288,8 @@
       "low": 19230.85,
       "close": 19468.4,
       "volume": 393802468,
-      "ema10": 19322.65,
-      "ema20": 19189.11,
+      "ema10": 19322.64,
+      "ema20": 19188.32,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -288,8 +301,8 @@
       "low": 19276.3,
       "close": 19331.6,
       "volume": 435762933,
-      "ema10": 19290.26,
-      "ema20": 19159.72,
+      "ema10": 19290.25,
+      "ema20": 19158.84,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -302,7 +315,7 @@
       "close": 19398.7,
       "volume": 415458965,
       "ema10": 19281.07,
-      "ema20": 19141.62,
+      "ema20": 19140.65,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -314,8 +327,8 @@
       "low": 19368.6,
       "close": 19441.1,
       "volume": 472155177,
-      "ema10": 19254.94,
-      "ema20": 19114.56,
+      "ema10": 19254.92,
+      "ema20": 19113.49,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -327,8 +340,8 @@
       "low": 19585.3,
       "close": 19656.45,
       "volume": 457903968,
-      "ema10": 19213.57,
-      "ema20": 19080.19,
+      "ema10": 19213.55,
+      "ema20": 19079.0,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -340,8 +353,8 @@
       "low": 19526.9,
       "close": 19706.75,
       "volume": 484237412,
-      "ema10": 19115.15,
-      "ema20": 19019.53,
+      "ema10": 19115.13,
+      "ema20": 19018.22,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -353,8 +366,8 @@
       "low": 19305.25,
       "close": 19489.35,
       "volume": 396387733,
-      "ema10": 18983.68,
-      "ema20": 18947.19,
+      "ema10": 18983.66,
+      "ema20": 18945.74,
       "rule1_met": true,
       "rule2_met": true,
       "entry_allowed": true
@@ -366,8 +379,8 @@
       "low": 18954.75,
       "close": 19185.05,
       "volume": 315630006,
-      "ema10": 18871.31,
-      "ema20": 18890.12,
+      "ema10": 18871.28,
+      "ema20": 18888.52,
       "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
@@ -379,8 +392,8 @@
       "low": 18757.75,
       "close": 18975.05,
       "volume": 400903084,
-      "ema10": 18801.59,
-      "ema20": 18859.08,
+      "ema10": 18801.56,
+      "ema20": 18857.31,
       "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
@@ -392,8 +405,8 @@
       "low": 19110.15,
       "close": 19132.45,
       "volume": 502767922,
-      "ema10": 18763.04,
-      "ema20": 18846.87,
+      "ema10": 18763.0,
+      "ema20": 18844.92,
       "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
@@ -405,8 +418,8 @@
       "low": 18535.55,
       "close": 19026.4,
       "volume": 464990648,
-      "ema10": 18680.95,
-      "ema20": 18816.81,
+      "ema10": 18680.9,
+      "ema20": 18814.65,
       "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
@@ -418,8 +431,8 @@
       "low": 18580.3,
       "close": 18652.85,
       "volume": 440702045,
-      "ema10": 18604.19,
-      "ema20": 18794.75,
+      "ema10": 18604.13,
+      "ema20": 18792.36,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -431,8 +444,8 @@
       "low": 18381.65,
       "close": 18595.3,
       "volume": 654180434,
-      "ema10": 18593.37,
-      "ema20": 18809.68,
+      "ema10": 18593.3,
+      "ema20": 18807.04,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -444,8 +457,8 @@
       "low": 18441.35,
       "close": 18463.6,
       "volume": 1425158751,
-      "ema10": 18592.94,
-      "ema20": 18832.25,
+      "ema10": 18592.86,
+      "ema20": 18829.33,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -457,8 +470,8 @@
       "low": 18575.15,
       "close": 18811.35,
       "volume": 394210801,
-      "ema10": 18621.68,
-      "ema20": 18871.05,
+      "ema10": 18621.58,
+      "ema20": 18867.83,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -470,8 +483,8 @@
       "low": 18424.3,
       "close": 18634.9,
       "volume": 779112778,
-      "ema10": 18579.54,
-      "ema20": 18877.34,
+      "ema10": 18579.41,
+      "ema20": 18873.78,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -483,8 +496,8 @@
       "low": 18039.6,
       "close": 18468.7,
       "volume": 662410428,
-      "ema10": 18567.23,
-      "ema20": 18902.86,
+      "ema10": 18567.08,
+      "ema20": 18898.92,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -496,8 +509,8 @@
       "low": 17433.0,
       "close": 17985.0,
       "volume": 508514483,
-      "ema10": 18589.13,
-      "ema20": 18948.56,
+      "ema10": 18588.94,
+      "ema20": 18944.21,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -509,8 +522,8 @@
       "low": 17571.6,
       "close": 17739.45,
       "volume": 505380008,
-      "ema10": 18723.38,
-      "ema20": 19049.99,
+      "ema10": 18723.15,
+      "ema20": 19045.18,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -522,8 +535,8 @@
       "low": 18155.75,
       "close": 18275.9,
       "volume": 320295188,
-      "ema10": 18942.03,
-      "ema20": 19187.94,
+      "ema10": 18941.75,
+      "ema20": 19182.62,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -535,8 +548,8 @@
       "low": 18373.05,
       "close": 18487.3,
       "volume": 323007081,
-      "ema10": 19090.06,
-      "ema20": 19283.94,
+      "ema10": 19089.71,
+      "ema20": 19278.07,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -548,8 +561,8 @@
       "low": 18913.6,
       "close": 18935.75,
       "volume": 301615231,
-      "ema10": 19224.01,
-      "ema20": 19367.8,
+      "ema10": 19223.58,
+      "ema20": 19361.31,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -561,8 +574,8 @@
       "low": 19069.85,
       "close": 19129.8,
       "volume": 343746157,
-      "ema10": 19288.07,
-      "ema20": 19413.28,
+      "ema10": 19287.54,
+      "ema20": 19406.1,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -574,8 +587,8 @@
       "low": 19102.2,
       "close": 19131.7,
       "volume": 433044808,
-      "ema10": 19323.24,
-      "ema20": 19443.12,
+      "ema10": 19322.6,
+      "ema20": 19435.19,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -587,8 +600,8 @@
       "low": 19335.95,
       "close": 19384.8,
       "volume": 746273239,
-      "ema10": 19365.8,
-      "ema20": 19475.9,
+      "ema10": 19365.02,
+      "ema20": 19467.13,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -600,8 +613,8 @@
       "low": 19183.65,
       "close": 19447.4,
       "volume": 441401918,
-      "ema10": 19361.58,
-      "ema20": 19485.49,
+      "ema10": 19360.62,
+      "ema20": 19475.8,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -613,8 +626,8 @@
       "low": 19260.8,
       "close": 19425.8,
       "volume": 406372118,
-      "ema10": 19342.51,
-      "ema20": 19489.5,
+      "ema10": 19341.34,
+      "ema20": 19478.79,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -626,8 +639,8 @@
       "low": 18875.4,
       "close": 19153.7,
       "volume": 420798551,
-      "ema10": 19324.0,
-      "ema20": 19496.2,
+      "ema10": 19322.57,
+      "ema20": 19484.36,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -639,8 +652,8 @@
       "low": 19031.5,
       "close": 19050.1,
       "volume": 672749276,
-      "ema10": 19361.85,
-      "ema20": 19532.26,
+      "ema10": 19360.1,
+      "ema20": 19519.17,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -652,8 +665,8 @@
       "low": 19358.8,
       "close": 19506.95,
       "volume": 407495299,
-      "ema10": 19431.13,
-      "ema20": 19583.01,
+      "ema10": 19428.99,
+      "ema20": 19568.55,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -665,8 +678,8 @@
       "low": 19175.3,
       "close": 19448.7,
       "volume": 333210045,
-      "ema10": 19414.28,
-      "ema20": 19591.02,
+      "ema10": 19411.66,
+      "ema20": 19575.03,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -678,8 +691,8 @@
       "low": 18994.2,
       "close": 19149.1,
       "volume": 347962798,
-      "ema10": 19406.63,
-      "ema20": 19606.0,
+      "ema10": 19403.43,
+      "ema20": 19588.33,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -691,8 +704,8 @@
       "low": 18797.65,
       "close": 19058.65,
       "volume": 400804474,
-      "ema10": 19463.85,
-      "ema20": 19654.09,
+      "ema10": 19459.95,
+      "ema20": 19634.56,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -704,8 +717,8 @@
       "low": 19223.95,
       "close": 19245.7,
       "volume": 392865564,
-      "ema10": 19553.9,
-      "ema20": 19716.77,
+      "ema10": 19549.13,
+      "ema20": 19695.19,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -717,8 +730,8 @@
       "low": 19116.5,
       "close": 19193.55,
       "volume": 467953110,
-      "ema10": 19622.39,
-      "ema20": 19766.36,
+      "ema10": 19616.55,
+      "ema20": 19742.5,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -730,8 +743,8 @@
       "low": 19324.0,
       "close": 19351.1,
       "volume": 402249850,
-      "ema10": 19717.69,
-      "ema20": 19826.65,
+      "ema10": 19710.55,
+      "ema20": 19800.29,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -743,8 +756,8 @@
       "low": 19594.9,
       "close": 19715.25,
       "volume": 489192867,
-      "ema10": 19799.15,
-      "ema20": 19876.71,
+      "ema10": 19790.43,
+      "ema20": 19847.57,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -756,8 +769,8 @@
       "low": 19657.7,
       "close": 19684.75,
       "volume": 719491830,
-      "ema10": 19817.79,
-      "ema20": 19893.7,
+      "ema10": 19807.14,
+      "ema20": 19861.5,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -769,8 +782,8 @@
       "low": 19847.7,
       "close": 19991.5,
       "volume": 767691313,
-      "ema10": 19847.36,
-      "ema20": 19915.7,
+      "ema10": 19834.34,
+      "ema20": 19880.1,
       "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
@@ -782,8 +795,8 @@
       "low": 19778.55,
       "close": 19815.45,
       "volume": 532219346,
-      "ema10": 19815.33,
-      "ema20": 19907.72,
+      "ema10": 19799.41,
+      "ema20": 19868.37,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -795,8 +808,8 @@
       "low": 19824.1,
       "close": 19861.5,
       "volume": 325310078,
-      "ema10": 19815.3,
-      "ema20": 19917.43,
+      "ema10": 19795.85,
+      "ema20": 19873.95,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -808,9 +821,9 @@
       "low": 19565.5,
       "close": 19875.7,
       "volume": 576841509,
-      "ema10": 19805.03,
-      "ema20": 19923.32,
-      "rule1_met": false,
+      "ema10": 19781.26,
+      "ema20": 19875.26,
+      "rule1_met": true,
       "rule2_met": false,
       "entry_allowed": false
     },
@@ -821,8 +834,8 @@
       "low": 19361.95,
       "close": 19535.7,
       "volume": 457013703,
-      "ema10": 19789.33,
-      "ema20": 19928.33,
+      "ema10": 19760.28,
+      "ema20": 19875.21,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -834,8 +847,8 @@
       "low": 19036.3,
       "close": 19388.3,
       "volume": 525516255,
-      "ema10": 19845.69,
-      "ema20": 19969.66,
+      "ema10": 19810.18,
+      "ema20": 19910.95,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -847,8 +860,8 @@
       "low": 19380.9,
       "close": 19422.45,
       "volume": 633097686,
-      "ema10": 19947.34,
-      "ema20": 20030.86,
+      "ema10": 19903.93,
+      "ema20": 19965.96,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -860,8 +873,8 @@
       "low": 19728.1,
       "close": 19906.3,
       "volume": 732250980,
-      "ema10": 20063.98,
-      "ema20": 20094.9,
+      "ema10": 20010.93,
+      "ema20": 20023.17,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -873,8 +886,8 @@
       "low": 19992.35,
       "close": 20021.95,
       "volume": 615591405,
-      "ema10": 20099.02,
-      "ema20": 20114.76,
+      "ema10": 20034.18,
+      "ema20": 20035.48,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
@@ -886,21 +899,8 @@
       "low": 20021.35,
       "close": 20036.9,
       "volume": 563866217,
-      "ema10": 20116.14,
-      "ema20": 20124.53,
-      "rule1_met": false,
-      "rule2_met": false,
-      "entry_allowed": false
-    },
-    {
-      "date": "08-09-2026",
-      "open": 20121.55,
-      "high": 20142.3,
-      "low": 20027.25,
-      "close": 20133.75,
-      "volume": 570806303,
-      "ema10": 20133.75,
-      "ema20": 20133.75,
+      "ema10": 20036.9,
+      "ema20": 20036.9,
       "rule1_met": false,
       "rule2_met": false,
       "entry_allowed": false
