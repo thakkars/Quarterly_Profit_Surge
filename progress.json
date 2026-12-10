@@ -1,11 +1,1 @@
-{
-  "phase": "complete",
-  "status": "complete",
-  "completed": 29,
-  "total": 29,
-  "pct": 100,
-  "current_company": "MSI Refresh Complete",
-  "elapsed_sec": 174,
-  "eta_sec": 0,
-  "ts": "2026-12-10T00:43:56Z"
-}
+{"phase": "complete", "status": "complete", "completed": 1115, "total": 1115, "pct": 100, "current_company": "Dataset refreshed successfully.", "elapsed_sec": 68, "eta_sec": 0, "ts": "2026-12-10T05:12:42.602738Z"}
