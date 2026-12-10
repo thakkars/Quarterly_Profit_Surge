@@ -2,42 +2,42 @@
   "latest": {
     "index_name": "NIFTY SMALLCAP 100",
     "symbol": "NSE:CNXSMALLCAP",
-    "date": "09-12-2026",
-    "cmp": 20040.3,
+    "date": "10-12-2026",
+    "cmp": 19923.7,
     "open": 20094.65,
     "high": 20155.2,
-    "low": 20026.6,
-    "close": 20040.3,
-    "change_pct": -0.3,
-    "volume": 198625179,
-    "ema10": 19828.78,
-    "ema20": 19636.22,
+    "low": 19906.7,
+    "close": 19923.7,
+    "change_pct": -0.88,
+    "volume": 508712965,
+    "ema10": 19807.58,
+    "ema20": 19625.12,
     "rule1_met": true,
     "rule2_met": true,
     "entry_allowed": true,
     "status_text": "ENTRY ALLOWED",
-    "rule1_desc": "CMP (20,040.30) > 10 EMA (19,828.78) and > 20 EMA (19,636.22)",
-    "rule2_desc": "10 EMA (19,828.78) > 20 EMA (19,636.22)",
+    "rule1_desc": "CMP (19,923.70) > 10 EMA (19,807.58) and > 20 EMA (19,625.12)",
+    "rule2_desc": "10 EMA (19,807.58) > 20 EMA (19,625.12)",
     "smallcap_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [],
       "monthly_resistance": [
         {
           "level": 20187,
-          "diff_pts": 146.7,
-          "diff_pct": 0.73
+          "diff_pts": 263.3,
+          "diff_pct": 1.32
         }
       ],
       "monthly_support": [
         {
           "level": 19224,
-          "diff_pts": -816.3,
-          "diff_pct": -4.07
+          "diff_pts": -699.7,
+          "diff_pct": -3.51
         },
         {
           "level": 16691,
-          "diff_pts": -3349.3,
-          "diff_pct": -16.71
+          "diff_pts": -3232.7,
+          "diff_pct": -16.23
         }
       ]
     },
@@ -56,88 +56,101 @@
       6048,
       4619
     ],
-    "nifty_cmp": 25870.45,
-    "nifty_change_pct": -0.36,
+    "nifty_cmp": 25719.45,
+    "nifty_change_pct": -0.94,
     "nifty_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -201.45,
-          "diff_pct": -0.78
+          "diff_pts": -50.45,
+          "diff_pct": -0.2
         },
         {
           "level": 25448,
-          "diff_pts": -422.45,
-          "diff_pct": -1.63
+          "diff_pts": -271.45,
+          "diff_pct": -1.06
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 502.55,
-          "diff_pct": 1.94
+          "diff_pts": 653.55,
+          "diff_pct": 2.54
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -1096.45,
-          "diff_pct": -4.24
+          "diff_pts": -945.45,
+          "diff_pct": -3.68
         },
         {
           "level": 21964,
-          "diff_pts": -3906.45,
-          "diff_pct": -15.1
+          "diff_pts": -3755.45,
+          "diff_pct": -14.6
         }
       ]
     },
-    "updated_at": "2026-12-10 05:13:09"
+    "updated_at": "2026-12-10 19:29:35"
   },
   "nifty": {
     "symbol": "NSE:NIFTY",
     "index_name": "NIFTY 50",
-    "cmp": 25870.45,
-    "change_pct": -0.36,
+    "cmp": 25719.45,
+    "change_pct": -0.94,
     "open": 25891.15,
     "high": 26008.25,
-    "low": 25832.35,
+    "low": 25704.4,
     "nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -201.45,
-          "diff_pct": -0.78
+          "diff_pts": -50.45,
+          "diff_pct": -0.2
         },
         {
           "level": 25448,
-          "diff_pts": -422.45,
-          "diff_pct": -1.63
+          "diff_pts": -271.45,
+          "diff_pct": -1.06
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 502.55,
-          "diff_pct": 1.94
+          "diff_pts": 653.55,
+          "diff_pct": 2.54
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -1096.45,
-          "diff_pct": -4.24
+          "diff_pts": -945.45,
+          "diff_pct": -3.68
         },
         {
           "level": 21964,
-          "diff_pts": -3906.45,
-          "diff_pct": -15.1
+          "diff_pts": -3755.45,
+          "diff_pct": -14.6
         }
       ]
     }
   },
   "history": [
+    {
+      "date": "10-12-2026",
+      "open": 20094.65,
+      "high": 20155.2,
+      "low": 19906.7,
+      "close": 19923.7,
+      "volume": 508712965,
+      "ema10": 19806.78,
+      "ema20": 19620.45,
+      "rule1_met": true,
+      "rule2_met": true,
+      "entry_allowed": true
+    },
     {
       "date": "09-12-2026",
       "open": 19990.25,
