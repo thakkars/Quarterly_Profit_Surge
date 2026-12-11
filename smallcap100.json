@@ -3,41 +3,41 @@
     "index_name": "NIFTY SMALLCAP 100",
     "symbol": "NSE:CNXSMALLCAP",
     "date": "10-12-2026",
-    "cmp": 19923.7,
-    "open": 20094.65,
-    "high": 20155.2,
-    "low": 19906.7,
-    "close": 19923.7,
-    "change_pct": -0.88,
-    "volume": 508712965,
-    "ema10": 19807.58,
-    "ema20": 19625.12,
-    "rule1_met": true,
+    "cmp": 19764.3,
+    "open": 19800.4,
+    "high": 19862.3,
+    "low": 19688.7,
+    "close": 19764.3,
+    "change_pct": -0.8,
+    "volume": 216692632,
+    "ema10": 19799.71,
+    "ema20": 19638.37,
+    "rule1_met": false,
     "rule2_met": true,
-    "entry_allowed": true,
-    "status_text": "ENTRY ALLOWED",
-    "rule1_desc": "CMP (19,923.70) > 10 EMA (19,807.58) and > 20 EMA (19,625.12)",
-    "rule2_desc": "10 EMA (19,807.58) > 20 EMA (19,625.12)",
+    "entry_allowed": false,
+    "status_text": "NO ENTRY",
+    "rule1_desc": "CMP (19,764.30) > 10 EMA (19,799.71) and > 20 EMA (19,638.37)",
+    "rule2_desc": "10 EMA (19,799.71) > 20 EMA (19,638.37)",
     "smallcap_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [],
       "monthly_resistance": [
         {
           "level": 20187,
-          "diff_pts": 263.3,
-          "diff_pct": 1.32
+          "diff_pts": 422.7,
+          "diff_pct": 2.14
         }
       ],
       "monthly_support": [
         {
           "level": 19224,
-          "diff_pts": -699.7,
-          "diff_pct": -3.51
+          "diff_pts": -540.3,
+          "diff_pct": -2.73
         },
         {
           "level": 16691,
-          "diff_pts": -3232.7,
-          "diff_pct": -16.23
+          "diff_pts": -3073.3,
+          "diff_pct": -15.55
         }
       ]
     },
@@ -56,83 +56,83 @@
       6048,
       4619
     ],
-    "nifty_cmp": 25719.45,
-    "nifty_change_pct": -0.94,
+    "nifty_cmp": 25780.9,
+    "nifty_change_pct": 0.24,
     "nifty_nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -50.45,
-          "diff_pct": -0.2
+          "diff_pts": -111.9,
+          "diff_pct": -0.43
         },
         {
           "level": 25448,
-          "diff_pts": -271.45,
-          "diff_pct": -1.06
+          "diff_pts": -332.9,
+          "diff_pct": -1.29
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 653.55,
-          "diff_pct": 2.54
+          "diff_pts": 592.1,
+          "diff_pct": 2.3
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -945.45,
-          "diff_pct": -3.68
+          "diff_pts": -1006.9,
+          "diff_pct": -3.91
         },
         {
           "level": 21964,
-          "diff_pts": -3755.45,
-          "diff_pct": -14.6
+          "diff_pts": -3816.9,
+          "diff_pct": -14.81
         }
       ]
     },
-    "updated_at": "2026-12-11 03:10:36"
+    "updated_at": "2026-12-11 07:16:54"
   },
   "nifty": {
     "symbol": "NSE:NIFTY",
     "index_name": "NIFTY 50",
-    "cmp": 25719.45,
-    "change_pct": -0.94,
-    "open": 25891.15,
-    "high": 26008.25,
-    "low": 25704.4,
+    "cmp": 25780.9,
+    "change_pct": 0.24,
+    "open": 25590.35,
+    "high": 25782.6,
+    "low": 25549.9,
     "nearest_sr": {
       "weekly_resistance": [],
       "weekly_support": [
         {
           "level": 25669,
-          "diff_pts": -50.45,
-          "diff_pct": -0.2
+          "diff_pts": -111.9,
+          "diff_pct": -0.43
         },
         {
           "level": 25448,
-          "diff_pts": -271.45,
-          "diff_pct": -1.06
+          "diff_pts": -332.9,
+          "diff_pct": -1.29
         }
       ],
       "monthly_resistance": [
         {
           "level": 26373,
-          "diff_pts": 653.55,
-          "diff_pct": 2.54
+          "diff_pts": 592.1,
+          "diff_pct": 2.3
         }
       ],
       "monthly_support": [
         {
           "level": 24774,
-          "diff_pts": -945.45,
-          "diff_pct": -3.68
+          "diff_pts": -1006.9,
+          "diff_pct": -3.91
         },
         {
           "level": 21964,
-          "diff_pts": -3755.45,
-          "diff_pct": -14.6
+          "diff_pts": -3816.9,
+          "diff_pct": -14.81
         }
       ]
     }
