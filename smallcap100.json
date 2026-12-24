@@ -2,7 +2,7 @@
   "latest": {
     "index_name": "NIFTY SMALLCAP 100",
     "symbol": "NSE:CNXSMALLCAP",
-    "date": "23-12-2026",
+    "date": "24-12-2026",
     "cmp": 19742.8,
     "open": 19832.5,
     "high": 19866.8,
@@ -103,7 +103,7 @@
         }
       ]
     },
-    "updated_at": "2026-12-24 11:21:50"
+    "updated_at": "2026-12-24 17:09:34"
   },
   "nifty": {
     "symbol": "NSE:NIFTY",
@@ -160,6 +160,19 @@
     }
   },
   "history": [
+    {
+      "date": "24-12-2026",
+      "open": 19832.5,
+      "high": 19866.8,
+      "low": 19726.85,
+      "close": 19742.8,
+      "volume": 466790197,
+      "ema10": 19787.83,
+      "ema20": 19728.6,
+      "rule1_met": false,
+      "rule2_met": true,
+      "entry_allowed": false
+    },
     {
       "date": "23-12-2026",
       "open": 19589.95,
