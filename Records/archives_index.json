@@ -1,5 +1,23 @@
 [
   {
+    "id": "S26_2027-01-01T13:00:21.828Z",
+    "shortCode": "S26",
+    "quarterKey": "Sep 2026",
+    "label": "September 2026",
+    "rawFile": "Records/rawdata_S26.json",
+    "excelFile": null,
+    "clearedBy": "Sachin",
+    "savedAt": "2027-01-01T13:00:21.828Z",
+    "totalStocks": 1141,
+    "counts": {
+      "accepted": 20,
+      "accepted_mcap": 8,
+      "promising": 0,
+      "rejected": 1111,
+      "pending": 2
+    }
+  },
+  {
     "id": "J26",
     "shortCode": "J26",
     "quarterKey": "Jun 2026",
