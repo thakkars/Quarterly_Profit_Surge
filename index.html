@@ -3622,21 +3622,21 @@
                     <div class="card-body">
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-current-qtr" onchange="handleMainFilterChange('filter-current-qtr','global-current-qtr','bypassCurrentQtr')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-current-qtr" checked onchange="handleMainFilterChange('filter-current-qtr','global-current-qtr','bypassCurrentQtr')">
                                 Current Quarter Surge
                             </label>
                             <span class="badge-inline" id="current-qtr-badge"></span>
                         </div>
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-peak-qtr" onchange="handleMainFilterChange('filter-peak-qtr','global-peak-qtr','bypassPeakQtr')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-peak-qtr" checked onchange="handleMainFilterChange('filter-peak-qtr','global-peak-qtr','bypassPeakQtr')">
                                 Highest Ever Quarter
                             </label>
                         </div>
                         <hr class="filter-divider">
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-growth" onchange="handleMainFilterChange('filter-growth','global-growth','bypassGrowth')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-growth" checked onchange="handleMainFilterChange('filter-growth','global-growth','bypassGrowth')">
                                 Latest QoQ Op. Profit >=
                             </label>
                             <div class="threshold-wrap">
@@ -3646,7 +3646,7 @@
                         </div>
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-promoter" onchange="handleMainFilterChange('filter-promoter','global-promoter','bypassPromoter')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-promoter" checked onchange="handleMainFilterChange('filter-promoter','global-promoter','bypassPromoter')">
                                 Promoter Holding >=
                             </label>
                             <div class="threshold-wrap">
@@ -3656,7 +3656,7 @@
                         </div>
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-pledged" onchange="handleMainFilterChange('filter-pledged','global-pledged','bypassPledged')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-pledged" checked onchange="handleMainFilterChange('filter-pledged','global-pledged','bypassPledged')">
                                 Pledged Shares <=
                             </label>
                             <div class="threshold-wrap">
@@ -3666,7 +3666,7 @@
                         </div>
                         <div class="filter-row">
                             <label class="filter-label">
-                                <input type="checkbox" class="strict-filter-checkbox" id="filter-wc" onchange="handleMainFilterChange('filter-wc','global-wc','bypassWc')">
+                                <input type="checkbox" class="strict-filter-checkbox" id="filter-wc" checked onchange="handleMainFilterChange('filter-wc','global-wc','bypassWc')">
                                 Working Capital Days <=
                             </label>
                             <div class="threshold-wrap">
@@ -8313,6 +8313,7 @@
         }
 
         document.addEventListener('DOMContentLoaded', function() {
+            updateStrictMasterCheckboxState();
             fetchData();
             loadSupportResistanceData();
             loadSmallcapData();
