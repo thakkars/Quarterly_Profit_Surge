@@ -3179,7 +3179,208 @@
             text-transform: uppercase;
             letter-spacing: 0.6px;
         }
+
+        /* Clear Results & Previous Quarters Buttons */
+        .btn-clear-results {
+            border: 1px solid rgba(239, 68, 68, 0.55);
+            background: rgba(239, 68, 68, 0.14);
+            color: #f87171;
+            padding: 6px 13px;
+            border-radius: var(--radius-md);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all var(--transition-fast);
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .btn-clear-results:hover {
+            background: rgba(239, 68, 68, 0.25);
+            border-color: #ef4444;
+            color: #ffffff;
+            box-shadow: 0 0 12px rgba(239, 68, 68, 0.3);
+        }
+
+        body.light-theme .btn-clear-results {
+            background: #fee2e2;
+            color: #b91c1c;
+            border-color: #f87171;
+        }
+
+        body.light-theme .btn-clear-results:hover {
+            background: #ef4444;
+            color: #ffffff;
+        }
+
+        .btn-prev-quarters {
+            border: 1px solid rgba(59, 130, 246, 0.45);
+            background: rgba(59, 130, 246, 0.12);
+            color: #60a5fa;
+            padding: 6px 13px;
+            border-radius: var(--radius-md);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: all var(--transition-fast);
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .btn-prev-quarters:hover {
+            background: rgba(59, 130, 246, 0.22);
+            border-color: #3b82f6;
+            color: #ffffff;
+        }
+
+        body.light-theme .btn-prev-quarters {
+            background: #dbeafe;
+            color: #1d4ed8;
+            border-color: #93c5fd;
+        }
+
+        body.light-theme .btn-prev-quarters:hover {
+            background: #2563eb;
+            color: #ffffff;
+        }
+
+        .clear-warning-box {
+            background: rgba(239, 68, 68, 0.12);
+            border: 1px solid rgba(239, 68, 68, 0.45);
+            color: #fca5a5;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.5;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        body.light-theme .clear-warning-box {
+            background: #fef2f2;
+            border-color: #f87171;
+            color: #991b1b;
+        }
+
+        .clear-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+            gap: 8px;
+        }
+
+        .clear-summary-stat {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-subtle);
+            border-radius: 8px;
+            padding: 8px 10px;
+            text-align: center;
+        }
+
+        body.light-theme .clear-summary-stat {
+            background: #f8fafc;
+            border-color: #e2e8f0;
+        }
+
+        .clear-summary-stat .stat-label {
+            font-size: 10px;
+            font-weight: 700;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .clear-summary-stat .stat-val {
+            font-size: 18px;
+            font-weight: 800;
+            margin-top: 2px;
+        }
+
+        .archive-item-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        body.light-theme .archive-item-card {
+            background: #f8fafc;
+            border-color: #e2e8f0;
+        }
+
+        .archive-item-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .archive-code-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 5px;
+            background: rgba(139, 92, 246, 0.18);
+            color: #c4b5fd;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+        }
+
+        body.light-theme .archive-code-badge {
+            background: #ede9fe;
+            color: #6d28d9;
+            border-color: #c4b5fd;
+        }
+
+        .archive-meta {
+            font-size: 11.5px;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+
+        .archive-badges {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .archive-badge {
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text-secondary);
+        }
+
+        body.light-theme .archive-badge {
+            background: #ffffff;
+            border-color: #cbd5e1;
+            color: #334155;
+        }
+
+        .bucket-pills-wrap {
+            flex-wrap: wrap;
+        }
     </style>
+    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
     <base target="_blank">
 </head>
 <body>
@@ -3379,6 +3580,8 @@
                     <button id="bucket-btn-promising" class="bucket-btn" onclick="setBucketFilter('promising')">⭐ Promising (<span id="count-promising">0</span>)</button>
                     <button id="bucket-btn-rejected" class="bucket-btn" onclick="setBucketFilter('rejected')">🔴 Rejected (<span id="count-rejected">0</span>)</button>
                 </div>
+                <button id="btn-clear-results" class="btn-clear-results" onclick="openClearResultsModal()" title="Archive current quarter data and clear Accepted, Accepted MCap > 3000, Promising, Rejected & stock list for a fresh start">🗑️ Clear Results</button>
+                <button id="btn-prev-quarters" class="btn-prev-quarters" onclick="openArchivesModal()" title="View previous quarters and download as Excel (does not load onto dashboard)">📥 Previous Quarters (<span id="prev-qtr-count">0</span>)</button>
             </div>
             <div class="bucket-actions">
                 <span class="bucket-info-text">Active Quarter: <strong id="bucket-active-quarter">-</strong></span>
@@ -4057,6 +4260,83 @@
             <div class="modal-footer" style="padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle);">
                 <span style="font-size: 12px; color: var(--text-muted);" id="mi-footer-text">Market Setup Insights &bull; S&amp;R from Support and resistance.xlsx</span>
                 <button onclick="closeMarketSetupModal()" class="btn btn-primary" style="padding: 6px 20px;">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Clear Results Confirmation Modal -->
+    <div class="modal-overlay" id="clear-results-modal" onclick="if(event.target===this) closeClearResultsModal()">
+        <div class="modal-content" style="max-width: 580px;">
+            <div class="modal-header">
+                <span>⚠️ Clear Results — Archive &amp; Fresh Start</span>
+                <button class="modal-close" onclick="closeClearResultsModal()">&#215;</button>
+            </div>
+            <div class="modal-body" style="padding: 22px; display: flex; flex-direction: column; gap: 16px;">
+                <div class="clear-warning-box">
+                    <span style="font-size: 20px; line-height: 1.2;">⚠️</span>
+                    <div>Once you click this, everything would be destroyed, and you have to rebuild it again.</div>
+                </div>
+
+                <div style="background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 8px; padding: 12px 14px; font-size: 13px; line-height: 1.6;">
+                    <div><strong>👤 Active User Being Cleared:</strong> <span id="cr-active-user" style="display: inline-block; padding: 2px 10px; border-radius: 12px; background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%); color: #fff; font-weight: 800; font-size: 12px;">-</span></div>
+                    <div><strong>📅 Quarter Being Saved:</strong> <strong id="cr-quarter-label">-</strong></div>
+                    <div><strong>💾 Saved Backup File:</strong> <code id="cr-archive-file" style="color: var(--accent-blue); font-size: 12px;">-</code></div>
+                    <div style="margin-top: 4px; font-size: 11.5px; color: var(--text-muted);">
+                        All data &amp; decisions (Accepted, Accepted MCap &gt; 3000, Promising, Rejected &amp; stock list) will be saved under the previous quarter first so you can download it as Excel anytime via <strong>📥 Previous Quarters</strong>.
+                        <span id="cr-other-user-note"></span>
+                    </div>
+                </div>
+
+                <div class="clear-summary-grid">
+                    <div class="clear-summary-stat">
+                        <div class="stat-label">Total Stocks</div>
+                        <div class="stat-val" id="cr-count-total" style="color: var(--text-primary);">0</div>
+                    </div>
+                    <div class="clear-summary-stat">
+                        <div class="stat-label">🟢 Accepted</div>
+                        <div class="stat-val" id="cr-count-accepted" style="color: #10b981;">0</div>
+                    </div>
+                    <div class="clear-summary-stat">
+                        <div class="stat-label">🔵 Acc &gt; 3k</div>
+                        <div class="stat-val" id="cr-count-mcap" style="color: #0ea5e9;">0</div>
+                    </div>
+                    <div class="clear-summary-stat">
+                        <div class="stat-label">⭐ Promising</div>
+                        <div class="stat-val" id="cr-count-promising" style="color: #f59e0b;">0</div>
+                    </div>
+                    <div class="clear-summary-stat">
+                        <div class="stat-label">🔴 Rejected</div>
+                        <div class="stat-val" id="cr-count-rejected" style="color: #ef4444;">0</div>
+                    </div>
+                </div>
+
+                <div id="cr-status-box" style="display: none; font-size: 12.5px; padding: 10px 12px; border-radius: 8px; background: rgba(255,255,255,0.04); border: 1px solid var(--border-subtle); color: var(--text-secondary);"></div>
+            </div>
+            <div class="modal-footer" style="padding: 12px 22px; display: flex; justify-content: flex-end; gap: 10px; border-top: 1px solid var(--border-subtle);">
+                <button id="cr-cancel-btn" class="btn btn-secondary" onclick="closeClearResultsModal()">Cancel</button>
+                <button id="cr-confirm-btn" class="btn btn-danger" style="font-weight: 700;" onclick="executeClearResults()">🗑️ Yes, Save &amp; Clear Everything</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Previous Quarters Archive Modal -->
+    <div class="modal-overlay" id="archives-modal" onclick="if(event.target===this) closeArchivesModal()">
+        <div class="modal-content" style="max-width: 720px;">
+            <div class="modal-header">
+                <span>📥 Previous Quarters — Download Excel Archives</span>
+                <button class="modal-close" onclick="closeArchivesModal()">&#215;</button>
+            </div>
+            <div class="modal-body" style="padding: 20px; display: flex; flex-direction: column; gap: 14px; max-height: 70vh; overflow-y: auto;">
+                <p style="font-size: 12.5px; color: var(--text-secondary); margin: 0; line-height: 1.5;">
+                    Click <strong>Download Excel</strong> on any saved quarter to download a multi-sheet Excel workbook (<em>Summary, Accepted, Accepted MCap &gt; 3000, Promising, Rejected, Pending, All Data</em>). Archived data is <strong>not</strong> loaded back onto the dashboard.
+                </p>
+                <div id="archives-list-container" style="display: flex; flex-direction: column; gap: 10px;">
+                    <div style="text-align: center; padding: 24px; color: var(--text-muted); font-size: 13px;">Loading saved quarters...</div>
+                </div>
+            </div>
+            <div class="modal-footer" style="padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-subtle);">
+                <span style="font-size: 11.5px; color: var(--text-muted);">Stored in <code>Records/</code> inside your GitHub repository</span>
+                <button class="btn btn-primary" onclick="closeArchivesModal()">Close</button>
             </div>
         </div>
     </div>
@@ -6164,8 +6444,27 @@
                     applyFiltersAndRender();
                     updateStrictMasterCheckboxState();
                 } else {
-                    document.getElementById('table-body').innerHTML = '<tr><td colspan="100%"><div class="error-state"><span class="icon">⚠️</span>DATA SYNC ERROR: JSON is empty. Click Run Backend Scraper to rebuild.</div></td></tr>';
+                    quarterlyColumns = [];
+                    allColumns = [];
+                    currentFilteredData = [];
+                    try {
+                        await loadDecisionsAndMerge();
+                    } catch(e) {
+                        console.warn("Failed to load/merge decisions on empty rawdata:", e);
+                    }
+                    ['count-all', 'count-pending', 'count-accepted', 'count-accepted_mcap', 'count-promising', 'count-rejected'].forEach(id => {
+                        const el = document.getElementById(id);
+                        if (el) el.textContent = '0';
+                    });
+                    const activeQtrEl = document.getElementById('bucket-active-quarter');
+                    if (activeQtrEl) activeQtrEl.textContent = getQuarterMeta(getCurrentQuarterCode()).label;
+                    const tbody = document.getElementById('table-body');
+                    if (tbody) {
+                        tbody.innerHTML = '<tr><td colspan="100%"><div class="error-state" style="color: var(--text-secondary);"><span class="icon">✨</span><div style="font-weight:700; font-size:15px; margin-bottom:6px; color: var(--text-primary);">Fresh quarter ready — no stocks loaded yet</div><div style="font-size:12.5px; margin-bottom:14px;">Click <strong>▶ Run Scraper</strong> to load new quarter results, or click <strong>📥 Previous Quarters</strong> to download archived quarters as Excel.</div><button class="btn btn-secondary" onclick="openArchivesModal()">📥 Download Previous Quarters</button></div></td></tr>';
+                    }
                     document.getElementById('row-count').innerText = 'Showing 0 of 0 stocks';
+                    updateUserSwitcherUI();
+                    updateCurrentQtrBadge();
                 }
             } catch (error) {
                 document.getElementById('table-body').innerHTML = '<tr><td colspan="100%"><div class="error-state"><span class="icon">❌</span>Raw data not found. Run the backend scraper!</div></td></tr>';
@@ -7312,10 +7611,712 @@
             }).join('');
         }
 
+        // ─────────────────────────────────────────────────────────────
+        // ARCHIVE, CLEAR RESULTS & PREVIOUS QUARTERS EXCEL DOWNLOAD
+        // ─────────────────────────────────────────────────────────────
+        let archivesIndex = [];
+
+        function utf8ToBase64(str) {
+            const bytes = new TextEncoder().encode(str);
+            const chunkSize = 0x8000;
+            let binary = '';
+            for (let i = 0; i < bytes.length; i += chunkSize) {
+                binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+            }
+            return btoa(binary);
+        }
+
+        function base64ToUtf8(b64) {
+            const binary = atob(b64.replace(/\s/g, ''));
+            const bytes = new Uint8Array(binary.length);
+            for (let i = 0; i < binary.length; i++) {
+                bytes[i] = binary.charCodeAt(i);
+            }
+            return new TextDecoder('utf-8').decode(bytes);
+        }
+
+        function getQuarterMeta(rawQtr) {
+            const fullMonths = {
+                jan: 'January', feb: 'February', mar: 'March', apr: 'April',
+                may: 'May', jun: 'June', jul: 'July', aug: 'August',
+                sep: 'September', oct: 'October', nov: 'November', dec: 'December'
+            };
+            const s = String(rawQtr || '').trim();
+            // Match short code first, e.g. "S26", "J26", "M26", "D26"
+            let m = s.match(/^([MJSD])(\d{2})$/i);
+            if (m) {
+                const code = m[1].toUpperCase();
+                const yy = m[2];
+                const codeToMon = { M: ['Mar', 'March'], J: ['Jun', 'June'], S: ['Sep', 'September'], D: ['Dec', 'December'] };
+                const [capMon, fullMon] = codeToMon[code];
+                const shortCode = `${code}${yy}`;
+                return {
+                    quarterKey: `${capMon} 20${yy}`,
+                    label: `${fullMon} 20${yy}`,
+                    shortCode,
+                    filename: `rawdata_${shortCode}.json`
+                };
+            }
+            // Match e.g. "Sep 2026" or "Sep26"
+            m = s.match(/^([A-Za-z]+)\s*[-_]?\s*(\d{2,4})$/);
+            if (m) {
+                const monKey = m[1].slice(0, 3).toLowerCase();
+                const yy = m[2].slice(-2);
+                const fullYear = m[2].length === 4 ? m[2] : `20${yy}`;
+                const fullMon = fullMonths[monKey] || m[1];
+                let shortPrefix = monKey.charAt(0).toUpperCase();
+                if (['jan', 'feb', 'mar'].includes(monKey)) shortPrefix = 'M';
+                else if (['apr', 'may', 'jun'].includes(monKey)) shortPrefix = 'J';
+                else if (['jul', 'aug', 'sep'].includes(monKey)) shortPrefix = 'S';
+                else if (['oct', 'nov', 'dec'].includes(monKey)) shortPrefix = 'D';
+                const shortCode = `${shortPrefix}${yy}`;
+                const capMon = monKey.charAt(0).toUpperCase() + monKey.slice(1);
+                return {
+                    quarterKey: `${capMon} ${fullYear}`,
+                    label: `${fullMon} ${fullYear}`,
+                    shortCode,
+                    filename: `rawdata_${shortCode}.json`
+                };
+            }
+            const fallback = getCurrentQuarterCode();
+            return fallback !== s ? getQuarterMeta(fallback) : {
+                quarterKey: s || 'Archive',
+                label: s || 'Archive',
+                shortCode: 'ARC',
+                filename: 'rawdata_ARC.json'
+            };
+        }
+
+        function getActiveQuarterForArchive() {
+            if (quarterlyColumns && quarterlyColumns.length > 0) {
+                return quarterlyColumns[0];
+            }
+            if (Array.isArray(rawData) && rawData.length > 0) {
+                const qCols = Object.keys(rawData[0]).filter(c => /^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{2,4}$/i.test(c.trim()));
+                if (qCols.length > 0) return qCols[0];
+            }
+            return getQuarterMeta(getCurrentQuarterCode()).quarterKey;
+        }
+
+        function computeDecisionCountsForRows(rows, evalMap) {
+            const counts = { accepted: 0, accepted_mcap: 0, promising: 0, rejected: 0, pending: 0 };
+            (rows || []).forEach(r => {
+                const { nse, bse } = getExchangeCodes(r);
+                const ticker = nse || bse || (r['Company (Page)'] || r['Name'] || '');
+                const st = (evalMap && evalMap[ticker]) || 'pending';
+                if (counts.hasOwnProperty(st)) counts[st]++;
+                else counts.pending++;
+            });
+            return counts;
+        }
+
+        function resolveArchiveFilename(meta, userName) {
+            const baseFile = `Records/${meta.filename}`;
+            const exists = (archivesIndex || []).some(a => a && a.rawFile === baseFile);
+            if (!exists) return baseFile;
+            const now = new Date();
+            const stamp = `${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, '0')}${String(now.getDate()).padStart(2, '0')}_${String(now.getHours()).padStart(2, '0')}${String(now.getMinutes()).padStart(2, '0')}`;
+            return `Records/rawdata_${meta.shortCode}_${userName}_${stamp}.json`;
+        }
+
+        async function githubGetFile(path, token) {
+            const headers = { 'Accept': 'application/vnd.github.v3+json' };
+            if (token) headers['Authorization'] = `Bearer ${token}`;
+            const res = await fetch(`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}?ref=${BRANCH}&t=${Date.now()}`, { headers });
+            if (!res.ok) return null;
+            return await res.json();
+        }
+
+        async function githubPutFile(path, contentStr, message, token) {
+            const existing = await githubGetFile(path, token);
+            const body = {
+                message,
+                content: utf8ToBase64(contentStr),
+                branch: BRANCH
+            };
+            if (existing && existing.sha) body.sha = existing.sha;
+            const res = await fetch(`https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`, {
+                method: 'PUT',
+                headers: {
+                    'Authorization': `Bearer ${token}`,
+                    'Accept': 'application/vnd.github.v3+json',
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(body)
+            });
+            if (!res.ok) {
+                const errData = await res.json().catch(() => ({}));
+                throw new Error(`${path}: ${errData.message || res.statusText || res.status}`);
+            }
+            return await res.json();
+        }
+
+        function updateArchivesCountBadge() {
+            const el = document.getElementById('prev-qtr-count');
+            if (el) el.textContent = Array.isArray(archivesIndex) ? archivesIndex.length : 0;
+        }
+
+        async function loadArchivesIndex() {
+            let loaded = null;
+            const token = getGitHubToken();
+            // 1. Try GitHub raw (fresh with cache buster)
+            try {
+                const rawUrl = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${BRANCH}/Records/archives_index.json?t=${Date.now()}`;
+                const res = await fetch(rawUrl);
+                if (res.ok) loaded = await res.json();
+            } catch (e) {}
+            // 2. Try local relative file
+            if (!Array.isArray(loaded)) {
+                try {
+                    const res = await fetch(`Records/archives_index.json?t=${Date.now()}`);
+                    if (res.ok) loaded = await res.json();
+                } catch (e) {}
+            }
+            // 3. Try GitHub contents API if authenticated
+            if (!Array.isArray(loaded) && token) {
+                try {
+                    const data = await githubGetFile('Records/archives_index.json', token);
+                    if (data && data.content) loaded = JSON.parse(base64ToUtf8(data.content));
+                } catch (e) {}
+            }
+            archivesIndex = Array.isArray(loaded) ? loaded : [];
+            updateArchivesCountBadge();
+            return archivesIndex;
+        }
+
+        function openClearResultsModal() {
+            const qtrKey = getActiveQuarterForArchive();
+            const meta = getQuarterMeta(qtrKey);
+            const allEvals = parseLocalEvaluations();
+            const userEvals = (allEvals.users && allEvals.users[currentActiveUser] && allEvals.users[currentActiveUser][qtrKey]) ||
+                              (allEvals[qtrKey] || {});
+            const counts = computeDecisionCountsForRows(rawData, userEvals);
+            const otherUsers = RESEARCH_USERS.filter(u => u !== currentActiveUser);
+            const archivePath = resolveArchiveFilename(meta, currentActiveUser);
+
+            const elUser = document.getElementById('cr-active-user');
+            const elQtr = document.getElementById('cr-quarter-label');
+            const elFile = document.getElementById('cr-archive-file');
+            const elOther = document.getElementById('cr-other-user-note');
+            if (elUser) elUser.textContent = currentActiveUser;
+            if (elQtr) elQtr.textContent = `${meta.label} (${meta.shortCode})`;
+            if (elFile) elFile.textContent = archivePath;
+            if (elOther) elOther.textContent = ` ${otherUsers.join(', ')}'s decisions remain safely preserved in decisions.json and inside the saved snapshot.`;
+
+            const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
+            setTxt('cr-count-total', Array.isArray(rawData) ? rawData.length : 0);
+            setTxt('cr-count-accepted', counts.accepted);
+            setTxt('cr-count-mcap', counts.accepted_mcap);
+            setTxt('cr-count-promising', counts.promising);
+            setTxt('cr-count-rejected', counts.rejected);
+
+            const statusBox = document.getElementById('cr-status-box');
+            if (statusBox) { statusBox.style.display = 'none'; statusBox.innerHTML = ''; }
+            const confirmBtn = document.getElementById('cr-confirm-btn');
+            const cancelBtn = document.getElementById('cr-cancel-btn');
+            if (confirmBtn) { confirmBtn.disabled = false; confirmBtn.textContent = '🗑️ Yes, Save & Clear Everything'; }
+            if (cancelBtn) cancelBtn.disabled = false;
+
+            document.getElementById('clear-results-modal').classList.add('open');
+        }
+
+        function closeClearResultsModal() {
+            const modal = document.getElementById('clear-results-modal');
+            if (modal) modal.classList.remove('open');
+        }
+
+        function parseLocalEvaluations() {
+            try {
+                const raw = localStorage.getItem('quarterly_evaluations');
+                const parsed = raw ? JSON.parse(raw) : {};
+                if (!parsed.users) parsed.users = {};
+                RESEARCH_USERS.forEach(u => {
+                    if (!parsed.users[u]) parsed.users[u] = {};
+                });
+                return parsed;
+            } catch (e) {
+                return { users: { Sachin: {}, Deepak: {} } };
+            }
+        }
+
+        async function executeClearResults() {
+            const token = getGitHubToken();
+            if (!token) {
+                closeClearResultsModal();
+                openTokenModal(function(t) {
+                    if (t) openClearResultsModal();
+                });
+                return;
+            }
+
+            const statusBox = document.getElementById('cr-status-box');
+            const confirmBtn = document.getElementById('cr-confirm-btn');
+            const cancelBtn = document.getElementById('cr-cancel-btn');
+            const setStatus = (html, isErr = false) => {
+                if (!statusBox) return;
+                statusBox.style.display = 'block';
+                statusBox.style.borderColor = isErr ? 'rgba(239, 68, 68, 0.5)' : 'var(--border-subtle)';
+                statusBox.style.color = isErr ? '#fca5a5' : 'var(--text-secondary)';
+                statusBox.innerHTML = html;
+            };
+
+            if (confirmBtn) { confirmBtn.disabled = true; confirmBtn.innerHTML = '<span class="spinner"></span> Saving &amp; Clearing...'; }
+            if (cancelBtn) cancelBtn.disabled = true;
+
+            // Stop any queued auto-sync so it cannot overwrite the clear
+            clearTimeout(gitHubSyncTimeout);
+
+            try {
+                // 1. Refresh latest archives index & remote decisions to avoid overwriting other user's work
+                await loadArchivesIndex();
+                setStatus('<span class="spinner"></span> Step 1/4: Saving full quarter snapshot to GitHub...');
+
+                const qtrKey = getActiveQuarterForArchive();
+                const meta = getQuarterMeta(qtrKey);
+                const archivePath = resolveArchiveFilename(meta, currentActiveUser);
+
+                let remoteDecisions = null;
+                try {
+                    const remoteDecFile = await githubGetFile('decisions.json', token);
+                    if (remoteDecFile && remoteDecFile.content) {
+                        remoteDecisions = JSON.parse(base64ToUtf8(remoteDecFile.content));
+                    }
+                } catch (e) {}
+
+                const workingEvals = parseLocalEvaluations();
+                if (remoteDecisions) {
+                    if (!remoteDecisions.users) remoteDecisions.users = {};
+                    RESEARCH_USERS.forEach(u => {
+                        if (!workingEvals.users[u]) workingEvals.users[u] = {};
+                        const rQ = (remoteDecisions.users && remoteDecisions.users[u]) || {};
+                        Object.keys(rQ).forEach(q => {
+                            if (u !== currentActiveUser) {
+                                // Always preserve other users' remote decisions
+                                workingEvals.users[u][q] = Object.assign({}, rQ[q] || {}, workingEvals.users[u][q] || {});
+                            } else if (!workingEvals.users[u][q]) {
+                                workingEvals.users[u][q] = Object.assign({}, rQ[q] || {});
+                            }
+                        });
+                    });
+                }
+
+                // Snapshot current rawData (prefer live rawData, fallback to remote rawdata.json if empty)
+                let rowsToArchive = Array.isArray(rawData) ? rawData.slice() : [];
+                if (rowsToArchive.length === 0) {
+                    try {
+                        const r = await githubGetFile('rawdata.json', token);
+                        if (r && r.content) {
+                            const parsedRaw = JSON.parse(base64ToUtf8(r.content));
+                            if (Array.isArray(parsedRaw)) rowsToArchive = parsedRaw;
+                        }
+                    } catch (e) {}
+                }
+
+                const userQtrMap = Object.assign({}, (workingEvals.users[currentActiveUser] && workingEvals.users[currentActiveUser][qtrKey]) || {});
+                const counts = computeDecisionCountsForRows(rowsToArchive, userQtrMap);
+                const savedAt = new Date().toISOString();
+
+                const decisionsSnapshot = { users: {} };
+                RESEARCH_USERS.forEach(u => {
+                    decisionsSnapshot.users[u] = Object.assign({}, (workingEvals.users[u] && workingEvals.users[u][qtrKey]) || {});
+                });
+
+                const archivePayload = {
+                    quarterKey: meta.quarterKey,
+                    label: meta.label,
+                    shortCode: meta.shortCode,
+                    clearedBy: currentActiveUser,
+                    savedAt,
+                    totalStocks: rowsToArchive.length,
+                    counts,
+                    decisions: decisionsSnapshot,
+                    rows: rowsToArchive
+                };
+
+                await githubPutFile(
+                    archivePath,
+                    JSON.stringify(archivePayload),
+                    `Archive ${meta.label} (${meta.shortCode}) by ${currentActiveUser} [skip ci]`,
+                    token
+                );
+
+                // 2. Update Records/archives_index.json
+                setStatus('<span class="spinner"></span> Step 2/4: Updating Previous Quarters index...');
+                const newEntry = {
+                    id: `${meta.shortCode}_${savedAt}`,
+                    shortCode: meta.shortCode,
+                    quarterKey: meta.quarterKey,
+                    label: meta.label,
+                    rawFile: archivePath,
+                    excelFile: null,
+                    clearedBy: currentActiveUser,
+                    savedAt,
+                    totalStocks: rowsToArchive.length,
+                    counts
+                };
+                const updatedIndex = [newEntry, ...archivesIndex.filter(a => a && a.rawFile !== archivePath)];
+                await githubPutFile(
+                    'Records/archives_index.json',
+                    JSON.stringify(updatedIndex, null, 2),
+                    `Update archives index with ${meta.label} (${meta.shortCode}) [skip ci]`,
+                    token
+                );
+                archivesIndex = updatedIndex;
+                updateArchivesCountBadge();
+
+                // 3. Clear ALL 4 categories for currentActiveUser in active quarter (keep other user intact!)
+                setStatus(`<span class="spinner"></span> Step 3/4: Clearing ${currentActiveUser}'s decisions (Accepted, Acc > 3k, Promising, Rejected)...`);
+                if (workingEvals.users && workingEvals.users[currentActiveUser]) {
+                    delete workingEvals.users[currentActiveUser][qtrKey];
+                    // Also delete normalized variants just in case
+                    Object.keys(workingEvals.users[currentActiveUser]).forEach(k => {
+                        const km = getQuarterMeta(k);
+                        if (km.shortCode === meta.shortCode && km.quarterKey === meta.quarterKey) {
+                            delete workingEvals.users[currentActiveUser][k];
+                        }
+                    });
+                }
+                // Keep root backward-compat key populated only with remaining other user's entries (or remove if empty)
+                const otherUser = RESEARCH_USERS.find(u => u !== currentActiveUser);
+                const otherQtrDecisions = (otherUser && workingEvals.users[otherUser] && workingEvals.users[otherUser][qtrKey]) || null;
+                if (otherQtrDecisions && Object.keys(otherQtrDecisions).length > 0) {
+                    workingEvals[qtrKey] = Object.assign({}, otherQtrDecisions);
+                } else {
+                    delete workingEvals[qtrKey];
+                }
+
+                const newDecisionsStr = JSON.stringify(workingEvals, null, 2);
+                await githubPutFile(
+                    'decisions.json',
+                    newDecisionsStr,
+                    `Clear ${currentActiveUser} decisions for ${meta.label} after archiving [skip ci]`,
+                    token
+                );
+                localStorage.setItem('quarterly_evaluations', JSON.stringify(workingEvals));
+
+                // 4. Reset rawdata.json to empty array []
+                setStatus('<span class="spinner"></span> Step 4/4: Clearing rawdata.json for a fresh quarter...');
+                await githubPutFile(
+                    'rawdata.json',
+                    '[]',
+                    `Reset rawdata.json after archiving ${meta.label} (${meta.shortCode}) [skip ci]`,
+                    token
+                );
+
+                // Reset live UI state
+                rawData = [];
+                currentFilteredData = [];
+                quarterlyColumns = [];
+                allColumns = [];
+                activeBucketFilter = 'pending';
+                document.querySelectorAll('.bucket-btn').forEach(b => b.classList.remove('active'));
+                const pendingBtn = document.getElementById('bucket-btn-pending');
+                if (pendingBtn) pendingBtn.classList.add('active');
+
+                ['count-all', 'count-pending', 'count-accepted', 'count-accepted_mcap', 'count-promising', 'count-rejected'].forEach(id => {
+                    const el = document.getElementById(id);
+                    if (el) el.textContent = '0';
+                });
+                const tbody = document.getElementById('table-body');
+                if (tbody) {
+                    tbody.innerHTML = '<tr><td colspan="100%"><div class="error-state" style="color: var(--text-secondary);"><span class="icon">✨</span><div style="font-weight:700; font-size:15px; margin-bottom:6px; color: var(--text-primary);">Cleared &amp; archived to ' + meta.label + ' (' + meta.shortCode + ')</div><div style="font-size:12.5px; margin-bottom:14px;">Everything for <strong>' + currentActiveUser + '</strong> has been saved safely in <code>' + archivePath + '</code>. Click <strong>▶ Run Scraper</strong> to start fresh, or click <strong>📥 Previous Quarters</strong> to download Excel.</div><button class="btn btn-secondary" onclick="openArchivesModal()">📥 Download Previous Quarters</button></div></td></tr>';
+                }
+                const rowCountEl = document.getElementById('row-count');
+                if (rowCountEl) rowCountEl.innerText = 'Showing 0 of 0 stocks';
+                updateSyncIndicator('synced', 'Archived & Cleared');
+
+                closeClearResultsModal();
+                showToast(`Archived ${meta.label} (${meta.shortCode}) & cleared ${currentActiveUser}'s dashboard!`, 'success', 5000);
+            } catch (err) {
+                console.error('Clear Results failed:', err);
+                setStatus(`❌ Failed: ${err.message}. No destructive clear was completed — please check your GitHub token (needs repo write access) and retry.`, true);
+                if (confirmBtn) { confirmBtn.disabled = false; confirmBtn.textContent = '🗑️ Retry Save & Clear'; }
+                if (cancelBtn) cancelBtn.disabled = false;
+                showToast(`Archive/Clear failed: ${err.message}`, 'error', 6000);
+            }
+        }
+
+        async function openArchivesModal() {
+            document.getElementById('archives-modal').classList.add('open');
+            const container = document.getElementById('archives-list-container');
+            if (container) {
+                container.innerHTML = '<div style="text-align: center; padding: 24px; color: var(--text-muted); font-size: 13px;"><span class="spinner"></span> Loading previous quarters...</div>';
+            }
+            await loadArchivesIndex();
+            renderArchivesList();
+        }
+
+        function closeArchivesModal() {
+            const modal = document.getElementById('archives-modal');
+            if (modal) modal.classList.remove('open');
+        }
+
+        function renderArchivesList() {
+            const container = document.getElementById('archives-list-container');
+            if (!container) return;
+            if (!archivesIndex || archivesIndex.length === 0) {
+                container.innerHTML = `<div style="text-align: center; padding: 28px; color: var(--text-muted); border: 1px dashed var(--border-subtle); border-radius: 10px;">
+                    <div style="font-size: 24px; margin-bottom: 6px;">📭</div>
+                    <div style="font-weight: 700; color: var(--text-primary); margin-bottom: 4px;">No archived quarters yet</div>
+                    <div style="font-size: 12px;">Click <strong>🗑️ Clear Results</strong> to archive the current quarter here.</div>
+                </div>`;
+                return;
+            }
+
+            container.innerHTML = archivesIndex.map((item, idx) => {
+                const counts = item.counts || {};
+                const dtStr = item.savedAt ? new Date(item.savedAt).toLocaleString('en-IN', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '-';
+                const total = item.totalStocks !== undefined ? item.totalStocks : ((counts.accepted || 0) + (counts.accepted_mcap || 0) + (counts.promising || 0) + (counts.rejected || 0) + (counts.pending || 0));
+                return `<div class="archive-item-card">
+                    <div style="flex: 1; min-width: 240px;">
+                        <div class="archive-item-title">
+                            <span>📅 ${item.label || item.quarterKey || 'Archive'}</span>
+                            <span class="archive-code-badge">${item.shortCode || '-'}</span>
+                        </div>
+                        <div class="archive-meta">Saved by <strong>${item.clearedBy || 'User'}</strong> &bull; ${dtStr} &bull; <code>${item.rawFile || ''}</code></div>
+                        <div class="archive-badges">
+                            <span class="archive-badge">Total: ${total}</span>
+                            <span class="archive-badge" style="color:#10b981;">🟢 Acc: ${counts.accepted || 0}</span>
+                            <span class="archive-badge" style="color:#0ea5e9;">🔵 &gt;3k: ${counts.accepted_mcap || 0}</span>
+                            <span class="archive-badge" style="color:#f59e0b;">⭐ Prom: ${counts.promising || 0}</span>
+                            <span class="archive-badge" style="color:#ef4444;">🔴 Rej: ${counts.rejected || 0}</span>
+                            <span class="archive-badge">⏳ Pend: ${counts.pending || 0}</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 8px; align-items: center; flex-shrink: 0;">
+                        <button class="btn btn-primary" style="padding: 7px 14px; font-size: 12px; font-weight: 700;" onclick="downloadArchiveAsExcel(${idx})">📥 Download Excel</button>
+                        <button class="btn btn-secondary" style="padding: 7px 10px; font-size: 11px;" title="Download raw JSON snapshot" onclick="downloadArchiveRawJson(${idx})">{ } JSON</button>
+                    </div>
+                </div>`;
+            }).join('');
+        }
+
+        async function fetchArchivePayload(item) {
+            const path = item.rawFile;
+            if (!path) throw new Error('Archive file path missing');
+            // 1. Try relative URL (works on GitHub Pages / local server)
+            try {
+                const res = await fetch(`${path}?t=${Date.now()}`);
+                if (res.ok) return await res.json();
+            } catch (e) {}
+            // 2. Try raw.githubusercontent.com
+            try {
+                const res = await fetch(`https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${BRANCH}/${path}?t=${Date.now()}`);
+                if (res.ok) return await res.json();
+            } catch (e) {}
+            // 3. Try GitHub Contents API (supports large/private or fresh commits)
+            const token = getGitHubToken();
+            const fileObj = await githubGetFile(path, token);
+            if (fileObj && fileObj.content) {
+                return JSON.parse(base64ToUtf8(fileObj.content));
+            }
+            if (fileObj && fileObj.download_url) {
+                const dl = await fetch(fileObj.download_url);
+                if (dl.ok) return await dl.json();
+            }
+            throw new Error(`Could not fetch ${path}`);
+        }
+
+        async function downloadArchiveRawJson(idx) {
+            const item = archivesIndex[idx];
+            if (!item) return;
+            try {
+                showToast(`Preparing ${item.label} JSON download...`, 'info', 2500);
+                const payload = await fetchArchivePayload(item);
+                const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = (item.rawFile || `rawdata_${item.shortCode}.json`).split('/').pop();
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+                showToast(`Downloaded ${a.download}`, 'success');
+            } catch (e) {
+                showToast(`Download failed: ${e.message}`, 'error', 5000);
+            }
+        }
+
+        function buildExcelRowsFromArchive(rows, evalByUser, primaryUser) {
+            const categoryLabel = {
+                accepted: 'Accepted',
+                accepted_mcap: 'Accepted MCap > 3000',
+                promising: 'Promising',
+                rejected: 'Rejected',
+                pending: 'Pending'
+            };
+            const enriched = [];
+            const buckets = {
+                accepted: [],
+                accepted_mcap: [],
+                promising: [],
+                rejected: [],
+                pending: []
+            };
+            const primaryMap = (evalByUser && evalByUser[primaryUser]) || {};
+
+            (rows || []).forEach(row => {
+                const { nse, bse } = getExchangeCodes(row);
+                const ticker = nse || bse || (row['Company (Page)'] || row['Name'] || '');
+                const rawStatus = primaryMap[ticker] || 'pending';
+                const out = {
+                    'Decision': categoryLabel[rawStatus] || 'Pending'
+                };
+                RESEARCH_USERS.forEach(u => {
+                    const st = (evalByUser && evalByUser[u] && evalByUser[u][ticker]) || 'pending';
+                    out[`Decision (${u})`] = categoryLabel[st] || 'Pending';
+                });
+                out['NSE Code'] = nse || '';
+                out['BSE Code'] = bse || '';
+                Object.keys(row).forEach(k => {
+                    if (k === 'NSE Code Exact' || k === 'Screener Name Exact' || k === 'Investing Name Exact') return;
+                    out[k] = row[k] !== undefined && row[k] !== null ? row[k] : '';
+                });
+                enriched.push(out);
+                if (buckets.hasOwnProperty(rawStatus)) buckets[rawStatus].push(out);
+                else buckets.pending.push(out);
+            });
+            return { enriched, buckets };
+        }
+
+        function downloadFallbackXls(filename, sheets) {
+            const esc = v => String(v === undefined || v === null ? '' : v)
+                .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            let xml = '<?xml version="1.0"?><?mso-application progid="Excel.Sheet"?>' +
+                '<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet">';
+            sheets.forEach(sh => {
+                const safeName = sh.name.replace(/[:\\/?*\[\]]/g, ' ').slice(0, 31);
+                xml += `<Worksheet ss:Name="${esc(safeName)}"><Table>`;
+                if (sh.aoa && sh.aoa.length > 0) {
+                    sh.aoa.forEach(r => {
+                        xml += '<Row>' + r.map(c => `<Cell><Data ss:Type="String">${esc(c)}</Data></Cell>`).join('') + '</Row>';
+                    });
+                } else {
+                    xml += '<Row><Cell><Data ss:Type="String">No stocks in this category</Data></Cell></Row>';
+                }
+                xml += '</Table></Worksheet>';
+            });
+            xml += '</Workbook>';
+            const blob = new Blob([xml], { type: 'application/vnd.ms-excel' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename.replace(/\.xlsx$/i, '.xls');
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        async function downloadArchiveAsExcel(idx) {
+            const item = archivesIndex[idx];
+            if (!item) return;
+
+            // If legacy archive already has a prebuilt .xlsx (e.g. Jun 2026), download it directly!
+            if (item.excelFile) {
+                try {
+                    const url = `https://raw.githubusercontent.com/${GITHUB_OWNER}/${GITHUB_REPO}/${BRANCH}/${item.excelFile}?t=${Date.now()}`;
+                    const res = await fetch(url);
+                    if (res.ok) {
+                        const blob = await res.blob();
+                        const blobUrl = URL.createObjectURL(blob);
+                        const a = document.createElement('a');
+                        a.href = blobUrl;
+                        a.download = item.excelFile.split('/').pop();
+                        document.body.appendChild(a);
+                        a.click();
+                        document.body.removeChild(a);
+                        URL.revokeObjectURL(blobUrl);
+                        showToast(`Downloaded ${a.download}`, 'success');
+                        return;
+                    }
+                } catch (e) {}
+            }
+
+            try {
+                showToast(`Generating Excel for ${item.label} (${item.shortCode})...`, 'info', 3000);
+                const payload = await fetchArchivePayload(item);
+                const rows = Array.isArray(payload) ? payload : (Array.isArray(payload.rows) ? payload.rows : []);
+                const primaryUser = (payload && payload.clearedBy && RESEARCH_USERS.includes(payload.clearedBy))
+                    ? payload.clearedBy
+                    : (RESEARCH_USERS.includes(item.clearedBy) ? item.clearedBy : currentActiveUser);
+
+                // Extract decisions by user from embedded snapshot (preferred) or decisions.json
+                let evalByUser = { Sachin: {}, Deepak: {} };
+                if (payload && payload.decisions && payload.decisions.users) {
+                    evalByUser = payload.decisions.users;
+                } else {
+                    const localAll = parseLocalEvaluations();
+                    RESEARCH_USERS.forEach(u => {
+                        evalByUser[u] = (localAll.users && localAll.users[u] && localAll.users[u][item.quarterKey]) || {};
+                    });
+                }
+
+                const { enriched, buckets } = buildExcelRowsFromArchive(rows, evalByUser, primaryUser);
+                const outFilename = `Results_${item.shortCode}_${primaryUser}.xlsx`;
+
+                const summaryAoa = [
+                    ['Quarterly Profit Surge — Archived Results'],
+                    ['Quarter', `${item.label} (${item.shortCode})`],
+                    ['Archived By', primaryUser],
+                    ['Saved At', item.savedAt ? new Date(item.savedAt).toLocaleString('en-IN') : '-'],
+                    ['Source File', item.rawFile || '-'],
+                    [],
+                    ['Category', 'Stock Count'],
+                    ['Total Stocks', rows.length],
+                    ['Accepted', buckets.accepted.length],
+                    ['Accepted MCap > 3000', buckets.accepted_mcap.length],
+                    ['Promising', buckets.promising.length],
+                    ['Rejected', buckets.rejected.length],
+                    ['Pending (No Action)', buckets.pending.length]
+                ];
+
+                if (typeof XLSX !== 'undefined' && XLSX && XLSX.utils) {
+                    const wb = XLSX.utils.book_new();
+                    const appendObjects = (name, arr) => {
+                        const ws = arr.length > 0
+                            ? XLSX.utils.json_to_sheet(arr)
+                            : XLSX.utils.aoa_to_sheet([['No stocks in this category']]);
+                        XLSX.utils.book_append_sheet(wb, ws, name);
+                    };
+                    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(summaryAoa), 'Summary');
+                    appendObjects('Accepted', buckets.accepted);
+                    appendObjects('Accepted MCap > 3000', buckets.accepted_mcap);
+                    appendObjects('Promising', buckets.promising);
+                    appendObjects('Rejected', buckets.rejected);
+                    appendObjects('Pending', buckets.pending);
+                    appendObjects('All Data', enriched);
+                    XLSX.writeFile(wb, outFilename);
+                    showToast(`Downloaded ${outFilename}`, 'success', 4000);
+                } else {
+                    const objectsToAoa = arr => {
+                        if (!arr.length) return [];
+                        const headers = Object.keys(arr[0]);
+                        return [headers, ...arr.map(o => headers.map(h => o[h]))];
+                    };
+                    downloadFallbackXls(outFilename, [
+                        { name: 'Summary', aoa: summaryAoa },
+                        { name: 'Accepted', aoa: objectsToAoa(buckets.accepted) },
+                        { name: 'Accepted MCap > 3000', aoa: objectsToAoa(buckets.accepted_mcap) },
+                        { name: 'Promising', aoa: objectsToAoa(buckets.promising) },
+                        { name: 'Rejected', aoa: objectsToAoa(buckets.rejected) },
+                        { name: 'Pending', aoa: objectsToAoa(buckets.pending) },
+                        { name: 'All Data', aoa: objectsToAoa(enriched) }
+                    ]);
+                    showToast(`Downloaded Excel (.xls) for ${item.label}`, 'success', 4000);
+                }
+            } catch (e) {
+                console.error('Excel download failed:', e);
+                showToast(`Excel download failed: ${e.message}`, 'error', 6000);
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', function() {
             fetchData();
             loadSupportResistanceData();
             loadSmallcapData();
+            loadArchivesIndex();
             const el = document.getElementById('main-table-container');
             el.addEventListener('mousedown', function(e) {
                 if (e.button !== 0) return;

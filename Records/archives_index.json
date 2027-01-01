@@ -1,0 +1,20 @@
+[
+  {
+    "id": "J26",
+    "shortCode": "J26",
+    "quarterKey": "Jun 2026",
+    "label": "June 2026",
+    "rawFile": "Records/rawdata_Jun26.json",
+    "excelFile": "Records/Results_Jun26.xlsx",
+    "clearedBy": "Auto Archive",
+    "savedAt": "2026-10-13T18:28:13+05:30",
+    "totalStocks": 4,
+    "counts": {
+      "accepted": 0,
+      "accepted_mcap": 0,
+      "promising": 0,
+      "rejected": 0,
+      "pending": 4
+    }
+  }
+]
